@@ -1,0 +1,4 @@
+naam="nasi"
+echo $naam
+
+
